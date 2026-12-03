@@ -1,0 +1,5 @@
+analysis,predictor,outcome,n,spearman_rho
+Pooled district-year,population_cagr_5y_pct,median_price_per_m2,125,0.19275576036866351
+Pooled district-year,aging_ratio_pct,median_price_per_m2,125,-0.43671274961597534
+Year-demeaned district-year,population_cagr_5y_pct,median_price_per_m2,125,0.2131551459293394
+Year-demeaned district-year,aging_ratio_pct,median_price_per_m2,125,-0.6721720430107526

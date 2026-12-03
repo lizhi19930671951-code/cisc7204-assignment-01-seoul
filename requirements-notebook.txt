@@ -1,0 +1,6 @@
+-r requirements.txt
+pyarrow>=16,<26
+geopandas>=1,<2
+seaborn>=0.13,<0.14
+scipy>=1.13,<2
+ipykernel>=6,<8
